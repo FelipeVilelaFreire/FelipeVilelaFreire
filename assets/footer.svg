@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="200" viewBox="0 0 1280 200" role="img" aria-label="Thanks for stopping by">
+  <style>
+    .sans { font-family: 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+    @keyframes wave { from { transform: translateX(0); } to { transform: translateX(-640px); } }
+    .w1 { animation: wave 10s linear infinite; }
+    .w2 { animation: wave 16s linear infinite reverse; }
+  </style>
+  <defs>
+    <linearGradient id="wg" x1="0" x2="1">
+      <stop offset="0" stop-color="#b829e3"/>
+      <stop offset=".5" stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#e0a92b"/>
+    </linearGradient>
+    <clipPath id="c"><rect width="1280" height="200" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="1280" height="200" fill="#07080f"/>
+    <g class="w2" opacity=".25">
+      <path d="M0 140 Q160 100 320 140 T640 140 T960 140 T1280 140 T1600 140 T1920 140 V200 H0Z" fill="url(#wg)"/>
+    </g>
+    <g class="w1" opacity=".5">
+      <path d="M0 160 Q160 130 320 160 T640 160 T960 160 T1280 160 T1600 160 T1920 160 V200 H0Z" fill="url(#wg)"/>
+    </g>
+    <text x="640" y="78" text-anchor="middle" class="sans" font-size="30" font-weight="700" fill="#ffffff">Thanks for stopping by.</text>
+    <text x="640" y="114" text-anchor="middle" class="sans" font-size="19" fill="#a9acc6">Let's build something real together.</text>
+  </g>
+</svg>

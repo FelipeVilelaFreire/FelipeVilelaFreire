@@ -11,9 +11,11 @@
 
 <br>
 
-I build **complete products**, not just screens: the database, the API, the shared logic, the web app, the mobile app and the admin panel behind them. My projects are used by real businesses and real people, so I care about what happens after the demo: permissions, edge cases, deploys and the small details that make software feel reliable.
+Hi! I am Felipe, a software developer from Brazil, now living in **Karlsruhe, Germany**. I am an exchange student in **Computer Science at HKA** while I finish my degree in **Information Systems at UFF**.
 
-Today I study **Computer Science at HKA** in Karlsruhe, after **Information Systems at UFF** in Brazil.
+For a year I worked as a **frontend developer intern at Prognum**, building React and TypeScript screens for financial software, plus Python scripts for the team's data work. In my own time I build complete products with Django, Next.js and React Native: a platform for the fitness market, an online store for a butcher shop and a tool that recovers lost sales.
+
+I enjoy turning a messy, real-world process into something simple to use, and I am learning German one Kapitel at a time. Open to **Werkstudent** and **HiWi** positions in Karlsruhe.
 
 <br>
 
